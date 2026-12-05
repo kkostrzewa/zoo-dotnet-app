@@ -1,0 +1,6 @@
+# Repo-owned. Default global_level for a file named .globalconfig is 100,
+# so these beat build/zoo.globalconfig (level 0).
+is_global = true
+
+# This is a console demo: argument validation on public statics is noise.
+dotnet_diagnostic.CA1062.severity = none
