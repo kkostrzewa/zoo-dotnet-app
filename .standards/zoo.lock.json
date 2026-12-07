@@ -1,7 +1,7 @@
 {
   "files": {
     ".editorconfig": {
-      "sha256": "04d7e477dc9c1e43b8c237ad710b5d004ccc17300a770e438258dbd286739808",
+      "sha256": "0c5e8fa600fe5c1330ce30386192fd37202b8dc264eecd98d76804fbf0355b7a",
       "strategy": "concat"
     },
     ".github/instructions/zoo-base.instructions.md": {
@@ -21,5 +21,5 @@
       "strategy": "managed"
     }
   },
-  "standards_version": "1.0.0"
+  "standards_version": "1.0.1"
 }
